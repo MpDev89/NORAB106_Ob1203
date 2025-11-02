@@ -1,0 +1,21 @@
+{
+    "files.associations": {
+        "common.h": "c",
+        "gpio.h": "c",
+        "stdint.h": "c",
+        "device.h": "c",
+        "util.h": "c",
+        "gpio_drv.h": "c",
+        "ratio": "c",
+        "system_error": "c",
+        "array": "c",
+        "functional": "c",
+        "tuple": "c",
+        "type_traits": "c",
+        "utility": "c",
+        "peripheral.h": "c",
+        "random": "c",
+        "ob1203_drv.h": "c",
+        "stddef.h": "c"
+    }
+}
